@@ -1,0 +1,66 @@
+REPORTE DETALLADO DE CALIDAD DEL AIRE (Estandar AQI)
+ZONA: Centro (ID: 1)
+   Clima: Viento 3.0 km/h, Humedad 85.0%
+   [MONITOREO ACTUAL]
+    - PM2.5: 234.00
+    - SO2:   15.00
+    - NO2:   1.00
+    - CO2:   30.00
+   [PREDICCION 24 HORAS]
+    - PM2.5: 242.19
+    - SO2:   17.25
+    - NO2:   1.15
+   ESTADO: MUY DANINO (Very Unhealthy - Morado)
+   ACCION: ALERTA DE SALUD. Evitar salir.
+ZONA: Norte (ID: 2)
+   Clima: Viento 3.0 km/h, Humedad 86.0%
+   [MONITOREO ACTUAL]
+    - PM2.5: 59.00
+    - SO2:   2.00
+    - NO2:   0.00
+    - CO2:   8.00
+   [PREDICCION 24 HORAS]
+    - PM2.5: 61.06
+    - SO2:   2.30
+    - NO2:   0.00
+   ESTADO: MODERADO (Moderate - Amarillo)
+   RIESGO: Aceptable. Personas muy sensibles deben cuidarse.
+ZONA: Sur (ID: 3)
+   Clima: Viento 5.0 km/h, Humedad 92.0%
+   [MONITOREO ACTUAL]
+    - PM2.5: 1.00
+    - SO2:   3.00
+    - NO2:   5.00
+    - CO2:   3.00
+   [PREDICCION 24 HORAS]
+    - PM2.5: 0.90
+    - SO2:   3.00
+    - NO2:   5.00
+   ESTADO: BUENO (Good - Verde)
+   RIESGO: Ninguno. La calidad del aire es satisfactoria.
+ZONA: Este (ID: 4)
+   Clima: Viento 5.0 km/h, Humedad 43.0%
+   [MONITOREO ACTUAL]
+    - PM2.5: 145.00
+    - SO2:   6.00
+    - NO2:   16.00
+    - CO2:   9.00
+   [PREDICCION 24 HORAS]
+    - PM2.5: 145.00
+    - SO2:   6.00
+    - NO2:   16.00
+   ESTADO: DANINO PARA GRUPOS SENSIBLES (Naranja)
+   RIESGO: Ninos y asmaticos deben reducir esfuerzos al aire libre.
+ZONA: Oeste (ID: 5)
+   Clima: Viento 4.0 km/h, Humedad 78.0%
+   [MONITOREO ACTUAL]
+    - PM2.5: 26.00
+    - SO2:   2.00
+    - NO2:   1.00
+    - CO2:   4.00
+   [PREDICCION 24 HORAS]
+    - PM2.5: 29.90
+    - SO2:   2.30
+    - NO2:   1.15
+   ESTADO: BUENO (Good - Verde)
+   RIESGO: Ninguno. La calidad del aire es satisfactoria.
